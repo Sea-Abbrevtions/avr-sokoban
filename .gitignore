@@ -1,0 +1,14 @@
+# Atmel / Microchip Studio generated output
+Debug/
+Release/
+.vs/
+*.o
+*.d
+*.elf
+*.eep
+*.hex
+*.lss
+*.map
+*.srec
+*.suo
+*.user
